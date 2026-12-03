@@ -192,3 +192,5 @@ button{font:inherit}
 .about-venture p{margin:5px 0}
 .about-venture small{font:8px Manrope;letter-spacing:.15em;color:#8e9aa7}
 @media(max-width:700px){.legal-page{padding:68px 6% 84px}.legal-page h1{font-size:clamp(45px,12vw,62px)}.legal-page>p,.legal-section p{font-size:13px}}
+
+.blank-page{min-height:calc(100vh - 78px - 220px)}
