@@ -26,10 +26,9 @@ jobs:
           python - <<'PY'
           from PIL import Image
           from pathlib import Path
-          import base64
-          src = Path("assets/sgn-icon.jpg.b64")
-          raw = base64.b64decode(src.read_text().strip())
           import io
+          src = Path("assets/sgn-icon.jpg.b64")
+          raw = src.read_bytes()
           art = Image.open(io.BytesIO(raw)).convert("RGB")
           Path("app/src/main/res/drawable-nodpi").mkdir(parents=True, exist_ok=True)
           art.save("app/src/main/res/drawable-nodpi/ic_launcher_art.png")
