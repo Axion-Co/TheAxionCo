@@ -122,7 +122,7 @@ public class MainActivity extends Activity {
         panel.setGravity(Gravity.CENTER);
         panel.setBackgroundColor(Color.WHITE);
         ImageView logo = new ImageView(this);
-        logo.setImageResource(com.sgnindia.app.R.drawable.sgn_logo);
+        logo.setImageResource(com.sgnindia.app.R.drawable.splash_logo);
         logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
         panel.addView(logo, new LinearLayout.LayoutParams(dp(230), dp(270)));
         ProgressBar spinner = new ProgressBar(this);
