@@ -8,6 +8,6 @@
     <path android:fillColor="#00834D" android:pathData="M153,148 C171,137 179,146 184,157 C172,153 165,158 161,169 L147,181 L137,168 Z"/>
     <path android:fillColor="#00834D" android:pathData="M90,192 C77,210 70,223 75,239 L103,239 L114,227 L126,239 L154,239 C151,221 139,207 128,196 Z"/>
     <path android:fillColor="#FFFFFF" android:pathData="M104,105 L114,100 L124,105 L114,111 Z"/>
-    <circle android:fillColor="#00834D" android:cx="102" android:cy="119" android:radius="4"/>
+    <path android:fillColor="#00834D" android:pathData="M98,119 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
     <path android:fillColor="#00834D" android:pathData="M155,99 L177,89 L190,93 L180,102 L164,106 Z"/>
 </vector>
